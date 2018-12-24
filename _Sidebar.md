@@ -1,4 +1,4 @@
 ## TOC
 
-- [Home]()
-- [GCli](gcli-intro.md)
+- **[Home](/gookit/gookit.github.io/wiki)**
+- **[GCli](gcli-intro.md)**
