@@ -1,0 +1,1 @@
+Gookit wiki footer
