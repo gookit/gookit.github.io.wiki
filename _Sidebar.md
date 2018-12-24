@@ -1,4 +1,4 @@
 ## TOC
 
-- [Home](/)
+- [Home]()
 - [GCli](gcli-intro.md)
